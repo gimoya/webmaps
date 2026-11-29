@@ -911,10 +911,14 @@ html.legacy-3d-loading #map .leaflet-top.leaflet-right > .leaflet-control {
     margin-bottom: 0 !important;
 }
 
-/* Ko-fi floating button: ~25% smaller, nudged up */
+/* Ko-fi floating button: ~25% smaller, equal inset from bottom and left */
 .floatingchat-container-wrap,
 .floatingchat-container-wrap-mobi {
-    transform: scale(0.75) translateY(-22px);
+    bottom: 16px !important;
+    left: 16px !important;
+    right: auto !important;
+    top: auto !important;
+    transform: scale(0.75);
     transform-origin: bottom left;
 }
 

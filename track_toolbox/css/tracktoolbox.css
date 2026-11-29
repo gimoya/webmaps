@@ -489,7 +489,7 @@
 
 .tracktoolbox-desc {
   min-height: 44px;
-  max-height: 72px;
+  max-height: 108px;
 }
 
 .tracktoolbox-export-mode {
@@ -646,20 +646,7 @@
   }
 
   #map .leaflet-control-zoom {
-    margin-top: 0 !important;
-    display: flex !important;
-    flex-direction: row;
-  }
-
-  #map .leaflet-control-zoom a {
-    float: none;
-    display: block;
-    border-bottom: none !important;
-    border-right: 1px solid rgba(255, 255, 255, 0.22) !important;
-  }
-
-  #map .leaflet-control-zoom a:last-child {
-    border-right: none !important;
+    display: none !important;
   }
 
   #map .leaflet-bar a,

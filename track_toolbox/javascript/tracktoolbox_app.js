@@ -284,6 +284,30 @@
 		if (files.length) handleFiles(files);
 	});
 
+	function isFileDrag(e) {
+		var types = e.dataTransfer && e.dataTransfer.types;
+		if (!types) return false;
+		for (var i = 0; i < types.length; i++) {
+			if (types[i] === 'Files') return true;
+		}
+		return false;
+	}
+	function onFileDragOver(e) {
+		if (!isFileDrag(e)) return;
+		e.preventDefault();
+		e.dataTransfer.dropEffect = 'copy';
+	}
+	document.addEventListener('dragenter', onFileDragOver);
+	document.addEventListener('dragover', onFileDragOver);
+	document.addEventListener('drop', function (e) {
+		if (!isFileDrag(e)) return;
+		e.preventDefault();
+		var files = Array.prototype.slice.call(e.dataTransfer.files || []);
+		if (!files.length) return;
+		dismissWelcomePanel();
+		handleFiles(files);
+	});
+
 	/* ---------- Search: fuzzy tracks[] (priority) + OSM Nominatim ---------- */
 	var SEARCH_NOMINATIM_MIN = 2;
 	var SEARCH_NOMINATIM_LIMIT = 6;
