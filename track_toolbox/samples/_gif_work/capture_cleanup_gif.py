@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(r"c:\GitHub\webmaps\track_toolbox")
 KML = ROOT / "samples" / "BOLOGNA_Track_Samples.kml"
 FRAMES = ROOT / "samples" / "_gif_work" / "frames"
-GIF = ROOT / "samples" / "bologna-cleanup.gif"
+GIF = ROOT / "demo_gif" / "desktop.gif"
 URL = "http://127.0.0.1:8779/"
 
 # After trimming Nadine (~22%–78%), digitize along the remaining line (mid nudged east).

@@ -12,7 +12,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(r"c:\GitHub\webmaps\track_toolbox")
 KML = ROOT / "samples" / "BOLOGNA_Track_Samples.kml"
 FRAMES = ROOT / "samples" / "_gif_work" / "frames_mobile"
-GIF = ROOT / "samples" / "bologna-cleanup-mobile.gif"
+GIF = ROOT / "demo_gif" / "mobile.gif"
 URL = "http://127.0.0.1:8779/"
 VIEW = {"width": 390, "height": 844}
 
